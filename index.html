@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admission FAQ Portal - Your ultimate blogging resource for current affairs, top engineering & medical colleges in India, PG admission guidance, Christ University, Mount Carmel College, and more.">
+  <title>Admission FAQ Portal - College Admissions, Cutoffs & Guidance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo" id="nav-logo">
+        <span>🎓</span> Admission FAQ <span>Portal</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="nav-tab active" data-target="home">Home</a></li>
+          <li><a href="#" class="nav-tab" data-target="guide">How to Post</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <!-- Moon Icon -->
+          <svg class="moon-icon" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.38 5.38 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.81 1-3.39 2.26-4.4A9 9 0 0 0 12 3z"/>
+          </svg>
+          <!-- Sun Icon -->
+          <svg class="sun-icon" viewBox="0 0 24 24">
+            <path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zM5.64 4.22a1 1 0 0 1 1.41 0l1.42 1.42a1 1 0 0 1-1.42 1.42L5.64 5.64a1 1 0 0 1 0-1.42zm11.31 11.31a1 1 0 0 1 1.42 0l1.42 1.42a1 1 0 0 1-1.42 1.42l-1.42-1.42a1 1 0 0 1 0-1.42zM2 12a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2H3a1 1 0 0 1-1-1zm16 0a1 1 0 0 1 1-1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM5.64 19.78a1 1 0 0 1 0-1.42l1.42-1.42a1 1 0 1 1 1.42 1.42l-1.42 1.42a1 1 0 0 1-1.42 0zm11.31-11.31a1 1 0 0 1 0-1.42l1.42-1.42a1 1 0 1 1 1.42 1.42l-1.42 1.42a1 1 0 0 1-1.42 0z"/>
+          </svg>
+        </button>
+        <button class="write-btn" id="write-blog-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+          Write a Blog
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-banner">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <h1>Your Guide to <span>College Admissions & Current Affairs</span></h1>
+      <p>Expert insights, detailed checklists, and dynamic cutoffs for Medical, Engineering, and General University admissions in India.</p>
+    </div>
+  </section>
+
+  <!-- Main View Container -->
+  <main class="container">
+    
+    <!-- Home/Blog Listing View -->
+    <div id="home-view">
+      <!-- Search and Filter Toolbar -->
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="search-input" placeholder="Search articles, colleges, exam cutoffs...">
+        </div>
+        
+        <div class="categories-container" id="category-tabs-container">
+          <!-- Dynamically populated categories -->
+        </div>
+      </div>
+
+      <!-- Blogs Grid -->
+      <div class="blogs-grid" id="blogs-grid">
+        <!-- Dynamically populated blogs -->
+      </div>
+    </div>
+
+    <!-- Blog Details Reader View -->
+    <div id="view-post-view" class="blog-view-container">
+      <button class="back-btn" id="view-back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Back to Articles
+      </button>
+      
+      <article class="article-layout" id="active-article">
+        <!-- Dynamically populated article -->
+      </article>
+    </div>
+
+    <!-- Create Blog View -->
+    <div id="create-post-view" class="blog-create-container">
+      <div class="form-wrapper">
+        <h2>Write a New Blog Post</h2>
+        <form id="create-blog-form">
+          <div class="form-grid">
+            
+            <div class="form-group">
+              <label for="post-title">Blog Title *</label>
+              <input type="text" id="post-title" class="form-control" placeholder="e.g., Top Dental Colleges in Karnataka" required>
+            </div>
+
+            <div class="form-group">
+              <label for="post-category">Category *</label>
+              <select id="post-category" class="form-control" required>
+                <option value="" disabled selected>Select Category</option>
+                <option value="Medical">Medical</option>
+                <option value="Engineering">Engineering</option>
+                <option value="General Admissions">General Admissions</option>
+                <option value="Current Affairs">Current Affairs</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="post-author">Author Name *</label>
+              <input type="text" id="post-author" class="form-control" placeholder="e.g., John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label for="post-symbol">Cover Emoji Icon *</label>
+              <select id="post-symbol" class="form-control" required>
+                <option value="🎓">🎓 Academic Gown (General)</option>
+                <option value="🩺">🩺 Stethoscope (Medical/Dental)</option>
+                <option value="💻">💻 Laptop (Engineering/Tech)</option>
+                <option value="📰">📰 Newspaper (Current Affairs)</option>
+                <option value="🏛️">🏛️ Classical Building (Colleges)</option>
+                <option value="📚">📚 Books (Prep/Syllabus)</option>
+                <option value="💡">💡 Idea Bulb (Tips & Guidance)</option>
+              </select>
+            </div>
+
+            <div class="form-group form-full-width">
+              <label for="post-excerpt">Short Excerpt (1-2 sentences) *</label>
+              <input type="text" id="post-excerpt" class="form-control" placeholder="Summarize your blog post to show on the card preview" required>
+            </div>
+
+            <div class="form-group form-full-width">
+              <label for="post-content">Blog Content (HTML tags are supported for custom layout) *</label>
+              <textarea id="post-content" rows="12" class="form-control" placeholder="Write your blog content here... Use headings (<h3>), lists (<ul><li>), and paragraphs (<p>) to structure your text." required></textarea>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="cancel-btn" id="create-cancel-btn">Cancel</button>
+            <button type="submit" class="write-btn">Publish Blog</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Guide View -->
+    <div id="guide-view" class="guide-container">
+      <div class="guide-wrapper">
+        <h2>How to Post Blogs Every Day</h2>
+        
+        <div class="guide-step">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <h3>Prepare Your Content</h3>
+            <p>Write down your blog article ahead of time. Gather correct information about dates, cutoffs, eligibility, fees, or exam syllabus. High-quality and accurate data is key to establishing trust.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <h3>Click on "Write a Blog"</h3>
+            <p>Click the <strong>Write a Blog</strong> button at the top right of the navigation header. This will open the blog composition interface.</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <h3>Fill Out the Details</h3>
+            <p>Provide all necessary information:</p>
+            <ul>
+              <li><strong>Title:</strong> Make it descriptive and keyword-rich (e.g., "Christ University BBA Admissions 2026").</li>
+              <li><strong>Category:</strong> Assign a category so readers can filter it instantly.</li>
+              <li><strong>Author:</strong> Put your name or organization name.</li>
+              <li><strong>Cover Emoji:</strong> Choose a relevant icon that matches your post content.</li>
+              <li><strong>Excerpt:</strong> Create a compelling summary for the main listing card.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <h3>Format the Content Body</h3>
+            <p>To make your blogs look clean, format your text in the content box. HTML elements are supported! For example:</p>
+            <ul>
+              <li>Use <code>&lt;p&gt;your text here&lt;/p&gt;</code> for paragraphs.</li>
+              <li>Use <code>&lt;h3&gt;Section Title&lt;/h3&gt;</code> for sub-headings.</li>
+              <li>Use <code>&lt;ul&gt;&lt;li&gt;List Item&lt;/li&gt;&lt;/ul&gt;</code> for lists.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">5</div>
+          <div class="step-content">
+            <h3>Publish and Persist</h3>
+            <p>Click <strong>Publish Blog</strong>. The portal will automatically calculate the read time, save your post to the browser's <code>localStorage</code>, and display it instantly. Because it is saved locally, it will remain there even when you reload the page!</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+          <button class="write-btn" id="guide-start-btn">Start Writing Now</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">🎓 Admission FAQ <span>Portal</span></div>
+      <p>&copy; 2026 Admission_FAQ_Portal. All rights reserved. Persistent client storage enabled.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="blogs-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
